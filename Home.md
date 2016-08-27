@@ -2,7 +2,7 @@
 
     map('u', 'e');
     mapkey('p', "Open the clipboard's URL in the current tab", function() {
-        Normal.getContentFromClipboard(function(response) {
+        Front.getContentFromClipboard(function(response) {
             window.location.href = response.data;
         });
     });
