@@ -8,7 +8,7 @@
     });
     map('P', 'cc');
     map('gi', 'i');
-    map('F', 'af');
+    map('F', 'gf');
     map('gf', 'w');
     map('`', '\'');
     // save default key `t` to temp key `>_t`
