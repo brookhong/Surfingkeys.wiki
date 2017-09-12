@@ -1,0 +1,23 @@
+## How to get start?
+Just press `?` to check default shortcuts, and try them.
+
+## How to disable Surfingkeys only on current site?
+Press `Alt-s` to disable Surfingkeys on current site, press `Alt-s` again to turn it on. Press `yj` to dump all settings into system clipboard, then paste it in your text editor, search `blacklist`.
+
+## How to add domain specific settings?
+To add below example in your settings will turn on `smartPageBoundary` on Google:
+
+    if ( document.origin === "https://www.google.com" ) {
+        settings.smartPageBoundary = true;
+    }
+
+## Conflict with other proxy extensions like SwitchyOmega?
+Press `spi` to look up your proxy mode, it should be `clear`, in which mode, Surfingkeys will not take control of proxy settings, this is the default mode.
+
+If it's not, press `spc` to set it to `clear`.
+
+## Unable to scroll in any way on some pages?
+There are some different reasons.
+1. The page content does not get focus. If focus was on toolbar or addressbar or some input box on the page, then Surfingkeys will not scroll.
+1. The page content gets focus, and you could use other keys in normal mode like `?` / `se`. Try `cs` to change scroll target, or try `w` to switch frame.
+1. A bug, please create an issue, and identify the URL you are having problem with scroll.
