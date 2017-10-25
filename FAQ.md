@@ -28,7 +28,7 @@ There are some different reasons.
 Prefix a number before `T`, for example, `12T` to go to the 12th tab.
 
 ## How to unmap many keys for some sites?
-There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and you feel happy with them, but you would also like some specific shortcuts from Surfingkeys to be available on those sites, just like @karlicoss does (#547). You could use `unmapAllExcept`, for example,
+There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and you feel happy with them, but you would also like some specific shortcuts from Surfingkeys to be available on those sites. You could use `unmapAllExcept`, for example,
 
     // only keep E, R and T from Surfingkeys for gmail.com and twitter.com
     unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
