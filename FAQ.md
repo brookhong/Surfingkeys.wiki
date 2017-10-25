@@ -23,3 +23,12 @@ There are some different reasons.
 1. The page content does not get focus. If focus was on toolbar or addressbar or some input box on the page, then Surfingkeys will not scroll.
 1. The page content gets focus, and you could use other keys in normal mode like `?` / `se`. Try `cs` to change scroll target, or try `w` to switch frame.
 1. A bug, please create an issue, and identify the URL you are having problem with scroll.
+
+## How to go to nth tab?
+Prefix a number before `T`, for example, `12T` to go to the 12th tab.
+
+## How to unmap many keys for some sites?
+There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and you feel happy with them, but you would also like some specific shortcuts from Surfingkeys to be available on those sites, just like @karlicoss does (#547). You could use `unmapAllExcept`, for example,
+
+    // only keep E, R and T from Surfingkeys for gmail.com and twitter.com
+    unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
