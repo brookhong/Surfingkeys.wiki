@@ -14,7 +14,7 @@ To add below example in your settings will turn on `smartPageBoundary` on Google
     }
 
 ## Conflict with other proxy extensions like SwitchyOmega?
-Press `spi` to look up your proxy mode, it should be `clear`, in which mode, Surfingkeys will not take control of proxy settings, this is the default mode.
+Press `se` to look up your proxy mode, it should be `clear`, in which mode, Surfingkeys will not take control of proxy settings, this is the default mode.
 
 If it's not, press `spc` to set it to `clear`.
 
