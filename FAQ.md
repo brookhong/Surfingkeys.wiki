@@ -32,3 +32,7 @@ There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and
 
     // only keep E, R and T from Surfingkeys for gmail.com and twitter.com
     unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
+
+## Totally not working on some sites?
+
+Please see [Surfingkeys across all pages](https://brookhong.github.io/2017/10/15/surfingkeys-across-all-pages.html)
