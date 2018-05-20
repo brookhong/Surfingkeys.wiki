@@ -1,4 +1,4 @@
-## How to get start?
+## How to get started?
 Just press `?` to check default shortcuts, and try them.
 
 ## How to disable Surfingkeys only on current site?
@@ -6,7 +6,7 @@ Press `Alt-s` to disable Surfingkeys on current site, press `Alt-s` again to tur
 
 >Note: Press `yj` to dump all settings into system clipboard, then paste it in your text editor, search `blacklist`.
 
-## How to add domain specific settings?
+## How to add domain-specific settings?
 To add below example in your settings will turn on `smartPageBoundary` on Google:
 
     if ( document.origin === "https://www.google.com" ) {
