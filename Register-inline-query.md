@@ -5,13 +5,13 @@ SurfingKeys will not provide default dictionary service from `0.9.33`, though `s
 
 You need register your own dictionary service for inline query by API `Front.registerInlineQuery`.
 
-    Front.registerInlineQuery(url, parseResult)
+    Front.registerInlineQuery(dictionary_service_definition)
 
 | parameter  | explanation |
 |:---------------| :-----|
-|**url**         | string or function, the dictionary service url or a function to return the dictionary service url.|
-|**parseResult** | function, a function to parse result from dictionary service and return a HTML string to render explanation.|
-|**headers**     | object[optional], in case your dictionary service needs authentication.|
+|**dictionary_service_definition.url**         | string or function, the dictionary service url or a function to return the dictionary service url.|
+|**dictionary_service_definition.parseResult** | function, a function to parse result from dictionary service and return a HTML string to render explanation.|
+|**dictionary_service_definition.headers**     | object[optional], in case your dictionary service needs authentication.|
 
 Take `shanbay` for example,
 
