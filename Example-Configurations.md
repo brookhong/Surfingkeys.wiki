@@ -4,4 +4,4 @@ This is a listing of example configurations created by users of this extension. 
 |repo|Description|
 |----|-----------|
 |[b0o/surfingkeys-conf](https://github.com/b0o/surfingkeys-conf)|Provides OmniBar SearchEngine completions for over 40 different sites, plus 160+ key-binding actions for 16 unique sites|
-|[mindgitrwx/Surfingkeys-config-ko](https://github.com/mindgitrwx/gitconventions/blob/master/SurfingKeys-config-ko.js)|Provides Korean SearchEngine completions, and some useful alias for google searches. In visual mode, It provides some useful functions like surronded plugin. Also, In stackoverflow , wikipedia, and nmuwiki, pages can be scrolled by D and U. More useful shortcuts are included. |
+|[mindgitrwx/Surfingkeys-config-ko](https://github.com/mindgitrwx/personal_configures/blob/master/Surfingkeys-config-ko.js)|Provides Korean SearchEngine completions, and some useful alias for google searches. In visual mode, It provides some useful functions like surronded plugin. Also, In stackoverflow , wikipedia, and nmuwiki, pages can be scrolled by D and U. More useful shortcuts are included. |
