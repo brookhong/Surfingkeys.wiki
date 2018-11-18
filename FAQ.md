@@ -39,3 +39,7 @@ There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and
 ## Totally not working on some sites?
 
 Please see [Surfingkeys across all pages](https://brookhong.github.io/2017/10/15/surfingkeys-across-all-pages.html)
+
+## How to bring focus back to page content from address bar without mouse?
+
+Please see [Bring focus back to page content from address bar](https://brookhong.github.io/2018/11/18/bring-focus-back-to-page-content-from-address-bar.html)
