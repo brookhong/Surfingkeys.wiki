@@ -1,5 +1,8 @@
 # How to install
-Go to Surfingkeys' Options (right click its icon in Chrome), enable Advanced mode and add/replace `settings.theme` with the one you want.
+Go to Surfingkeys' Options (right click its icon in Chrome), enable Advanced mode and add/replace `settings.theme` with the one you want.  
+
+The original style is at [pages/frontend.css](https://github.com/brookhong/Surfingkeys/blob/master/pages/frontend.css). 
+ Feel free to add your own below!
 
 # Themes
 
