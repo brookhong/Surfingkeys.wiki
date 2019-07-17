@@ -1,11 +1,12 @@
 # How to install
-Go to Surfingkeys'Options (right click its icon in Chrome), enable Advanced mode and add/replace `settings.theme` with the one you want.
+Go to Surfingkeys' Options (right click its icon in Chrome), enable Advanced mode and add/replace `settings.theme` with the one you want.
 
 # Themes
 
 ## Spacemacs
+<img src="hhttps://user-images.githubusercontent.com/6773039/61409824-e78fcd80-a897-11e9-8ebe-eb85b73b8291.png" width="300">
 
-![image](https://user-images.githubusercontent.com/6773039/61409824-e78fcd80-a897-11e9-8ebe-eb85b73b8291.png)
+![Spacemacs theme preview](https://user-images.githubusercontent.com/6773039/61409824-e78fcd80-a897-11e9-8ebe-eb85b73b8291.png?v=4&s=100)
 
 	settings.theme = `
 	.sk_theme {
