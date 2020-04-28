@@ -30,10 +30,10 @@ The original style is at [pages/frontend.css](https://github.com/brookhong/Surfi
 		color: #333;
 		background: #ffff00aa;
 	}
-	.sk_theme #sk_omnibarSearchResult ul>li:nth-child(odd) {
+	.sk_theme #sk_omnibarSearchResult ul li:nth-child(odd) {
 		background: #5d4d7a55;
 	}
-	.sk_theme #sk_omnibarSearchResult ul>li.focused {
+	.sk_theme #sk_omnibarSearchResult ul li.focused {
 		background: #5d4d7aaa;
 	}
 	.sk_theme #sk_omnibarSearchResult .omnibar_folder {
@@ -67,10 +67,10 @@ settings.theme = `
 .sk_theme .omnibar_highlight {
     color: #ebdbb2;
 }
-.sk_theme #sk_omnibarSearchResult>ul>li:nth-child(odd) {
+.sk_theme #sk_omnibarSearchResult ul li:nth-child(odd) {
     background: #282828;
 }
-.sk_theme #sk_omnibarSearchResult>ul>li.focused {
+.sk_theme #sk_omnibarSearchResult ul li.focused {
     background: #d3869b;
 }
 #sk_status, #sk_find {
@@ -121,10 +121,10 @@ settings.theme = `
 .sk_theme .separator {
   color: #859900;
 }
-.sk_theme #sk_omnibarSearchResult>ul>li:nth-child(odd) {
+.sk_theme #sk_omnibarSearchResult ul li:nth-child(odd) {
   background: #002F3B;
 }
-.sk_theme #sk_omnibarSearchResult>ul>li.focused {
+.sk_theme #sk_omnibarSearchResult ul li.focused {
   background: #083D4A;
 }
 #sk_status, #sk_find {
