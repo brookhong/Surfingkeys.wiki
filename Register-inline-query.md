@@ -80,7 +80,41 @@ Front.registerInlineQuery({
     }
 });
 ```
-
+### Example `Jisho`
+```javascript
+Front.registerInlineQuery({
+    url: function(q) {
+        return `https://jisho.org/search/${q}`;
+    },
+    parseResult: function(res) {
+        var parser = new DOMParser();
+        var doc = parser.parseFromString(res.text, "text/html");
+        var result = doc.querySelector("#primary>div.exact_block");
+        if (result) {
+            result.querySelectorAll('div>span.furigana').forEach(function(e){
+                br = document.createElement("br");
+                e.appendChild(br);
+            });
+            result.querySelectorAll('h4').forEach(function(e){
+                e.remove();
+            });
+            result.querySelectorAll('div>div.concept_light-status').forEach(function(e){
+                e.remove();
+            });
+            result.querySelectorAll('div>a.light-details_link').forEach(function(e){
+                e.remove();
+            });
+            result.querySelectorAll('div>span.meaning-abstract').forEach(function(e){
+                e.remove();
+            });
+            result.querySelectorAll('div>span.supplemental_info').forEach(function(e){
+                e.outerHTML = "&nbsp;" + e.outerHTML;
+            });
+            var exp = result.innerHTML;
+            return exp;
+        }    }
+});
+```
 ## `q` to query word under cursor in visual mode
 ![image](https://user-images.githubusercontent.com/288207/41193439-59def02e-6c3e-11e8-824e-dfdf2ab9a021.png)
 
