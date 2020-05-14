@@ -138,10 +138,11 @@ settings.theme = `
 }`;
 ```
 
-# Tomorrow-Night / Nord / Doom One (themes editor & hints)
+# [Tomorrow-Night / Nord / Doom One / Monokai](https://github.com/Foldex/surfingkeys-config)
 ![tomorrow_omni](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/tomorrow_omni.png)
 ![nord_omni](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/nord_omni.png)
 ![doom_one](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/doom_one_omni.png)
-[Github Repo](https://github.com/Foldex/surfingkeys-config)
+![monokai](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/monokai_omni.png)
+
 
 ***
