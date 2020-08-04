@@ -115,6 +115,64 @@ Front.registerInlineQuery({
         }    }
 });
 ```
+
+### Example `Merrian-Webster dictionary`
+```javascript
+const API_KEY = 'your_own_personal_token';
+const API_URL = 'https://dictionaryapi.com/api/v3';
+
+Front.registerInlineQuery({
+    url: function(q) {
+        const url = `${API_URL}/references/learners/json/${q}?key=${API_KEY}`;
+        return url;
+    },
+    parseResult: function(res) {
+        try {
+            const [firstResult] = JSON.parse(res.text);
+            if (firstResult) {
+                let definitionsList = `<ul><li>No definitions found</li></ul>`;
+                let pronunciationsList = `<ul><li>No pronunciations found</li></ul>`;
+                if (firstResult.hasOwnProperty('shortdef')) {
+                    const definitions = [];
+                    for (let definition of firstResult.shortdef) {
+                        definitions.push(`${definition}`);
+                    }
+                    const definitionListItems = definitions.map(function(definition) {
+                        return `<li>${definition}</li>`;
+                    });
+                    definitionsList = `<ul>${definitionListItems.join('')}</ul>`;
+                    //TODO: Separate this function if possible
+                }
+                if (firstResult.hasOwnProperty('hwi')) {
+                   const pronunciations = [];
+                   for (let pronunciation of firstResult.hwi.prs) {
+                      if (pronunciation.l) {
+                        pronunciations.push(`<li>${pronunciation.l} -- ${pronunciation.ipa}</li>`);
+                      }
+                      pronunciations.push(`<li>${pronunciation.ipa}</li>`);
+                   }
+                   
+                   pronunciationsList = `<ul>${pronunciations.join('')}</ul>`;
+                }
+                return `
+                   <h3>Pronunciations</h3>
+                   ${pronunciationsList}
+                   <hr/>
+                   <h3>Definitions</h3>
+                   ${definitionsList}
+                `;
+            } else {
+                return `
+                  <h3>This is not the definition you were looking for...</h3>
+                `;
+            }
+        } catch (e) {
+            console.log(e.message);
+            return 'Something bad happend... Look behind you, a three headed monkey!';
+        }
+    }
+});
+```
 ## `q` to query word under cursor in visual mode
 ![image](https://user-images.githubusercontent.com/288207/41193439-59def02e-6c3e-11e8-824e-dfdf2ab9a021.png)
 
