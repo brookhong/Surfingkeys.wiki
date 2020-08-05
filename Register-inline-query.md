@@ -145,14 +145,18 @@ Front.registerInlineQuery({
                 }
                 if (firstResult.hasOwnProperty('hwi')) {
                    const pronunciations = [];
-                   for (let pronunciation of firstResult.hwi.prs) {
-                      if (pronunciation.l) {
-                        pronunciations.push(`<li>${pronunciation.l} -- ${pronunciation.ipa}</li>`);
-                      }
-                      pronunciations.push(`<li>${pronunciation.ipa}</li>`);
+                   const resultPronunciationsArray = firstResult.hwi.prs;
+                   if (resultPronunciationsArray && resultPronunciationsArray.length !== 0) {
+                       for (let i=0; i < resultPronunciationsArray.length; i++) {
+                          if (resultPronunciationsArray[i].l) {
+                            pronunciations.push(`<li>${resultPronunciationsArray[i].l} -- ${resultPronunciationsArray[i].ipa}</li>`);
+                          } else {
+                              pronunciations.push(`<li>${resultPronunciationsArray[i].ipa}</li>`);
+                          }
+                       }
+                       
+                       pronunciationsList = `<ul>${pronunciations.join('')}</ul>`;
                    }
-                   
-                   pronunciationsList = `<ul>${pronunciations.join('')}</ul>`;
                 }
                 return `
                    <h3>Pronunciations</h3>
