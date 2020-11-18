@@ -1,4 +1,4 @@
- Front.registerInlineQuery({
+    Front.registerInlineQuery({
         url: "https://api.shanbay.com/bdc/search/?word=",
         parseResult: function(res) {
             try {
