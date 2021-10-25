@@ -144,7 +144,7 @@ settings.theme = `
 ![doom_one](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/doom_one_omni.png)
 ![monokai](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/monokai_omni.png)
 
-# [Zenbonse](https://github.com/thuanpham2311/dotfiles/blob/master/surfingkeys.js)
+## [Zenbonse](https://github.com/thuanpham2311/dotfiles/blob/master/surfingkeys.js)
 
 ![demo zenbonse](https://raw.githubusercontent.com/thuanpham2311/img/master/demo_zenbonse_surfingkeys_omnibar.png)
 
