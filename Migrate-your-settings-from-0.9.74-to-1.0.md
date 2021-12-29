@@ -30,3 +30,7 @@ You could also add below code at the very beginning of your snippets, which will
 Of course, you could exclude the unwanted APIs by deleting corresponding lines.
 
 Here is the [API doc](https://github.com/brookhong/Surfingkeys/blob/master/docs/API.md).
+
+Some other breaking changes:
+
+* `addSearchAliasX` was replaced with `addSearchAlias`.
