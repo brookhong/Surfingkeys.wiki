@@ -14,6 +14,7 @@ You could also add below code at the very beginning of your snippets, which will
         getClickableElements,
         vmapkey,
         map,
+        unmap,
         cmap,
         addSearchAlias,
         removeSearchAlias,
