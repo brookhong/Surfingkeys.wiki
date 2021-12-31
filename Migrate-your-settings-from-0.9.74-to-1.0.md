@@ -36,3 +36,4 @@ Here is the [API doc](https://github.com/brookhong/Surfingkeys/blob/master/docs/
 * `addSearchAliasX` was replaced with `addSearchAlias`.
 * `Hints.numericHints = true;` was replaced with `Hints.setNumeric()`.
 * `Hints.characters = "abcd";` was replaced with `Hints.setCharacters("abcd")`.
+* `settings.blacklistPattern` was replaced with `settings.blocklistPattern`.
