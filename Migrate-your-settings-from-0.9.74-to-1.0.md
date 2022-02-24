@@ -15,6 +15,7 @@ You could also add below code at the very beginning of your snippets, which will
         vmapkey,
         map,
         unmap,
+        unmapAllExcept,
         vunmap,
         cmap,
         addSearchAlias,
