@@ -5,7 +5,9 @@ SurfingKeys will not provide default dictionary service from `0.9.33`, though `s
 
 You need register your own dictionary service for inline query by API `Front.registerInlineQuery`.
 
-    Front.registerInlineQuery(dictionary_service_definition)
+```js
+Front.registerInlineQuery(dictionary_service_definition)
+```
 
 | parameter  | explanation |
 |:---------------| :-----|
