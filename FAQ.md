@@ -6,15 +6,17 @@ Press `Alt-s` to disable Surfingkeys on current site, press `Alt-s` again to tur
 
 >Note: Press `yj` to dump all settings into system clipboard, then paste it in your text editor, search `blacklist`.
 
-## How to disable pdf viewer from Surfingkeys?
+## How to disable PDF viewer from Surfingkeys?
 Press `;s`.
 
 ## How to add domain-specific settings?
 To add below example in your settings will turn on `smartPageBoundary` on Google:
 
-    if ( document.origin === "https://www.google.com" ) {
-        settings.smartPageBoundary = true;
-    }
+```js
+if ( document.origin === "https://www.google.com" ) {
+    settings.smartPageBoundary = true;
+}
+```
 
 ## Conflict with other proxy extensions like SwitchyOmega?
 Press `se` to look up your proxy mode, it should be `clear`, in which mode, Surfingkeys will not take control of proxy settings, this is the default mode.
@@ -33,8 +35,10 @@ Prefix a number before `T`, for example, `12T` to go to the 12th tab.
 ## How to unmap many keys for some sites?
 There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and you feel happy with them, but you would also like some specific shortcuts from Surfingkeys to be available on those sites. You could use `unmapAllExcept`, for example,
 
-    // only keep E, R and T from Surfingkeys for gmail.com and twitter.com
-    unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
+```js
+// only keep E, R and T from Surfingkeys for gmail.com and twitter.com
+unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
+```
 
 ## Totally not working on some sites?
 
