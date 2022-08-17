@@ -18,7 +18,7 @@ Front.registerInlineQuery(dictionary_service_definition)
 ### Example `shanbay`
 
 ```javascript
-    Front.registerInlineQuery({
+    api.Front.registerInlineQuery({
         url: "https://api.shanbay.com/bdc/search/?word=",
         parseResult: function(res) {
             try {
@@ -54,7 +54,7 @@ Front.registerInlineQuery(dictionary_service_definition)
 ### Example `Youdao`
 
 ```javascript
-Front.registerInlineQuery({
+api.Front.registerInlineQuery({
     url: function(q) {
         return `http://dict.youdao.com/w/eng/${q}/#keyfrom=dict2.index`;
     },
@@ -84,7 +84,7 @@ Front.registerInlineQuery({
 ```
 ### Example `Jisho`
 ```javascript
-Front.registerInlineQuery({
+api.Front.registerInlineQuery({
     url: function(q) {
         return `https://jisho.org/search/${q}`;
     },
@@ -123,7 +123,7 @@ Front.registerInlineQuery({
 const API_KEY = 'your_own_personal_token';
 const API_URL = 'https://dictionaryapi.com/api/v3';
 
-Front.registerInlineQuery({
+api.Front.registerInlineQuery({
     url: function(q) {
         const url = `${API_URL}/references/learners/json/${q}?key=${API_KEY}`;
         return url;
