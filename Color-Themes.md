@@ -6,6 +6,38 @@ The original style is at [pages/frontend.css](https://github.com/brookhong/Surfi
 
 # Themes
 
+## [kanagawa](https://github.com/tylerwolf35/kanagawa-surfingkeys)
+![Kanagawa Preview](https://raw.githubusercontent.com/tylerwolf35/kanagawa-surfingkeys/main/screenshot.png)
+```css
+settings.theme = `
+.sk_theme {
+	background: #1F1F28;
+	color: #DCD7BA;
+}
+.sk_theme tbody {
+	color: #98BB6C;
+}
+.sk_theme input {
+	color: #D9DCE0;
+}
+.sk_theme .url {
+	color: #76946;
+}
+.sk_theme .annotation {
+	color: #957FB8;
+}
+.sk_theme .omnibar_highlight {
+	color: #333;
+	background: #DCD7BA;
+}
+.sk_theme #sk_omnibarSearchResult ul>li:nth-child(odd) {
+	background: #2D4F67;
+}
+.sk_theme #sk_omnibarSearchResult ul>li.focused {
+	background: #938AA9;
+}`;
+```
+
 ## Spacemacs
 ![Spacemacs theme preview](https://user-images.githubusercontent.com/6773039/61409824-e78fcd80-a897-11e9-8ebe-eb85b73b8291.png?v=4&s=100)
 
