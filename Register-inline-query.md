@@ -118,7 +118,7 @@ api.Front.registerInlineQuery({
 });
 ```
 
-### Example `Merrian-Webster dictionary`
+### Example `Merriam-Webster dictionary`
 ```javascript
 const API_KEY = 'your_own_personal_token';
 const API_URL = 'https://dictionaryapi.com/api/v3';
