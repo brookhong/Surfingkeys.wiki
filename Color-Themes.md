@@ -178,9 +178,9 @@ settings.theme = `
 ![doom_one](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/doom_one_omni.png)
 ![monokai](https://raw.githubusercontent.com/Foldex/surfingkeys-config/master/captures/monokai_omni.png)
 
-## [Zenbonse](https://github.com/thuanpham2311/dotfiles/blob/master/surfingkeys.js)
+## [Zenbonse](https://github.com/thuanowa/dotfiles/blob/linux/surfingkeys.js)
 
-![demo zenbonse](https://raw.githubusercontent.com/thuanpham2311/img/master/demo_zenbonse_surfingkeys_omnibar.png)
+![demo zenbonse](https://raw.githubusercontent.com/thuanowa/img/master/demo_zenbonse_surfingkeys_omnibar.png)
 
 ```css
 settings.theme = `
@@ -218,7 +218,7 @@ settings.theme = `
 `;
 ```
 
-![demo zenbonse](https://raw.githubusercontent.com/thuanpham2311/img/master/demo_zenbonse_surfingkeys_hint.png)
+![demo zenbonse](https://raw.githubusercontent.com/thuanowa/img/master/demo_zenbonse_surfingkeys_hint.png)
 
 ```js
 const hintsCss =
