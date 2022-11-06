@@ -120,6 +120,7 @@ api.Front.registerInlineQuery({
 
 ### Example `Merriam-Webster dictionary`
 ```javascript
+// Go to https://dictionaryapi.com/ and get an API key for Learners Dictionary.
 const API_KEY = 'your_own_personal_token';
 const API_URL = 'https://dictionaryapi.com/api/v3';
 
