@@ -227,7 +227,7 @@ const hintsCss =
 api.Hints.style(hintsCss);
 api.Hints.style(hintsCss, "text");
 ```
-## [Github light](https://github.com/thuanowa/dotfiles/blob/linux/surfingkeys.js)
+## [Github light](https://github.com/thuanowa/dotfiles/blob/d12da4df0be91e5e86699c3d7bdb4c1ce043466f/surfingkeys.js)
 
 ![image](https://user-images.githubusercontent.com/40050527/198188578-28b2ed5a-d365-4b6c-be4d-c058286bf950.png)
 ![image](https://user-images.githubusercontent.com/40050527/198188618-0de0c670-df3a-471d-8def-bd60fd91e16c.png)
