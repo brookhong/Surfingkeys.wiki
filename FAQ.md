@@ -37,7 +37,7 @@ There are some sites (e.g. Gmail, Twitter, etc.) have their own keybindings, and
 
 ```js
 // only keep E, R and T from Surfingkeys for gmail.com and twitter.com
-unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
+api.unmapAllExcept(['E','R','T'], /gmail.com|twitter.com/);
 ```
 
 ## Totally not working on some sites?
