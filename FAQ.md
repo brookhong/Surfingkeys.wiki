@@ -47,3 +47,11 @@ Please see [Surfingkeys across all pages](https://brookhong.github.io/2017/10/15
 ## How to bring focus back to page content from address bar without mouse?
 
 Please see [Bring focus back to page content from address bar](https://brookhong.github.io/2018/11/18/bring-focus-back-to-page-content-from-address-bar.html)
+
+## How to use `jk` for escape in the ACE editor
+
+Add this to your settings:
+
+```
+api.aceVimMap('jk', '<Esc>', 'insert');
+```
