@@ -325,7 +325,8 @@ Source code: https://github.com/rose-pine/surfingkeys
 ![rose_pine_dawn_12](https://user-images.githubusercontent.com/40050527/215377342-1d9417f7-c35d-485c-84cf-9ce0fc987866.png)
 
 ***
-### Base on monokai:
+## Base on monokai
+
 omni:
 <img width="1376" alt="image" src="https://github.com/brookhong/Surfingkeys/assets/504766/2575b628-a80d-4b6c-a837-5ac30147d6d3">
 <img width="971" alt="image" src="https://github.com/brookhong/Surfingkeys/assets/504766/066593c3-3fb5-4cc3-9322-7d65d41182ef">
